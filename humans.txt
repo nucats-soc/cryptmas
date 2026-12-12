@@ -1,0 +1,12 @@
+/* CREDITS */
+Puzzles, story and site: the NUCATS team + Claude to do the UI (i dislike ui/ux design)
+Stockings and cat: masterfully drawn in Paint 3D by a virtuoso akin to Michelangelo (me)
+Cat: unpaid intern/mascot, almost perpetually asleep on the job
+
+/* SPECIAL THANKS */
+to Everyone who stayed up doing this when they didn't have to. I put aside time for it, so I'm glad someone has interacted with it even a little :)
+
+/* SITE INFO */
+Plain HTML, CSS and JS hosted via GitHub Pages.
+Every day is sealed with AES-256.
+No trackers, no cookies, no server, all static (mostly because I'm lazy).

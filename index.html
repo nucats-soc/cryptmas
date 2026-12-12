@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Twelve Days of Cryptmas | NUCATS</title>
+  <meta name="description" content="A cryptography puzzle a day from 12 to 23 December, from NUCATS. No experience needed.">
+  <meta name="theme-color" content="#A4262C">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Twelve Days of Cryptmas">
+  <meta property="og:description" content="A cryptography puzzle a day from 12 to 23 December, from NUCATS. No experience needed.">
+  <meta property="og:url" content="https://nucats-soc.github.io/cryptmas/">
+  <meta property="og:image" content="https://nucats-soc.github.io/cryptmas/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/style.css?v=e4d75f9268">
+</head>
+<!--
+  Hello, source reader. You're exactly who this is for.
+  The elves left more than one door open. Start where every repository starts.
+-->
+<body data-root="./" data-page="calendar">
+  <header class="site-nav" id="site-nav"></header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>The Twelve Days of Cryptmas</h1>
+      <p class="lede">Santa's gone missing! His workshop AI has locked everyone out, but someone at the North Pole is sneaking transmissions to us. Solve the puzzles and save Christmas!</p>
+    </section>
+
+    <section class="fireplace" id="fireplace" aria-labelledby="cal-title">
+      <h2 id="cal-title" class="visually-hidden">The calendar</h2>
+      <div class="chimney" aria-hidden="true">
+        <svg class="wreath" viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="40" fill="none" stroke="#2C4D2A" stroke-width="16"/>
+          <g fill="#3E6A3A">
+            <ellipse cx="60" cy="22" rx="12" ry="6"/><ellipse cx="88" cy="32" rx="12" ry="6" transform="rotate(45 88 32)"/>
+            <ellipse cx="98" cy="60" rx="6" ry="12"/><ellipse cx="88" cy="88" rx="12" ry="6" transform="rotate(-45 88 88)"/>
+            <ellipse cx="32" cy="88" rx="12" ry="6" transform="rotate(45 32 88)"/><ellipse cx="22" cy="60" rx="6" ry="12"/>
+            <ellipse cx="32" cy="32" rx="12" ry="6" transform="rotate(-45 32 32)"/>
+          </g>
+          <g fill="#A4262C"><circle cx="74" cy="24" r="4"/><circle cx="97" cy="46" r="4"/><circle cx="96" cy="76" r="4"/><circle cx="24" cy="76" r="4"/><circle cx="23" cy="44" r="4"/><circle cx="46" cy="24" r="4"/></g>
+          <path d="M60 100 l-14 14 M60 100 l14 14" stroke="#A4262C" stroke-width="6" stroke-linecap="round"/>
+          <path d="M48 96 q12 12 24 0 q-12 -10 -24 0 Z" fill="#A4262C"/>
+        </svg>
+      </div>
+      <div class="mantel"></div>
+      <ol class="stockings" id="calendar"></ol>
+      <div class="firebox">
+        <div class="firebox__opening" aria-hidden="true">
+          <svg class="fire" viewBox="0 0 200 110">
+            <defs>
+              <linearGradient id="smoke-fade" gradientUnits="userSpaceOnUse" x1="0" y1="90" x2="0" y2="6">
+                <stop offset="0" stop-color="#B9A784" stop-opacity="0.6"/>
+                <stop offset="0.55" stop-color="#B9A784" stop-opacity="0.35"/>
+                <stop offset="1" stop-color="#B9A784" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="smoke-soft" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="1.1"/></filter>
+            </defs>
+            <g class="smoke" filter="url(#smoke-soft)">
+              <path fill="none" stroke="url(#smoke-fade)" stroke-width="4" stroke-linecap="round" stroke-dasharray="20 5 11 7"
+                    d="M100 90 C92 72 108 60 100 44 C93 31 106 22 100 6">
+                <animate attributeName="stroke-dashoffset" values="0;-43" dur="3.2s" repeatCount="indefinite"/>
+                <animate attributeName="d" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"
+                  values="M100 90 C92 72 108 60 100 44 C93 31 106 22 100 6;
+                          M100 90 C107 73 93 59 101 44 C108 32 95 21 102 6;
+                          M100 90 C92 72 108 60 100 44 C93 31 106 22 100 6"/>
+              </path>
+            </g>
+            <rect x="38" y="92" width="124" height="15" rx="7.5" fill="#5A3520" transform="rotate(-6 100 99)"/>
+            <rect x="38" y="92" width="124" height="15" rx="7.5" fill="#6A4228" transform="rotate(6 100 99)"/>
+            <g class="coals" fill="#C2363C"><circle cx="78" cy="104" r="2.5"/><circle cx="100" cy="106" r="2.2"/><circle cx="122" cy="104" r="2.5"/></g>
+            <g class="flames">
+              <path class="flame f1" d="M58 104 C44 74 66 66 62 40 C80 58 74 76 86 84 C90 64 84 48 96 22 C110 52 126 70 112 104 Z" fill="#E8742F"/>
+              <path class="flame f2" d="M92 104 C82 80 100 70 98 46 C112 64 110 78 120 84 C124 70 120 60 128 44 C142 66 146 86 134 104 Z" fill="#F2A743"/>
+              <path class="flame f3" d="M76 104 C70 86 84 78 82 62 C94 74 92 84 100 88 C104 76 100 68 108 56 C118 74 120 90 112 104 Z" fill="#FBE08A"/>
+              <path class="flame f4" d="M40 104 C34 88 46 80 44 66 C54 78 54 88 60 92 Z" fill="#E8742F"/>
+              <path class="flame f5" d="M140 104 C148 90 140 80 146 66 C156 82 160 94 152 104 Z" fill="#F2A743"/>
+            </g>
+            <g class="embers" fill="#FBE08A"><circle cx="70" cy="40" r="1.6"/><circle cx="118" cy="30" r="1.3"/><circle cx="96" cy="14" r="1.2"/></g>
+          </svg>
+        </div>
+        <div class="firebox__stone" aria-hidden="true"></div>
+        <button class="cat" type="button" aria-label="Pet the cat">
+          <span class="cat__body">
+            <img src="assets/img/cat.png" alt="" width="210" height="119">
+            <img class="cat__breath" src="assets/img/cat.png" alt="" width="210" height="119">
+            <svg class="cat__eyes" viewBox="0 0 210 119" aria-hidden="true">
+              <g class="eyes-open" fill="none" stroke="#FBF3DE" stroke-linecap="round">
+                <ellipse cx="25.5" cy="63.5" rx="3.4" ry="4.6" stroke-width="2.6"/>
+                <path d="M42.5 59.5 L45 57.5 V67" stroke-width="3" stroke-linejoin="round"/>
+              </g>
+              <g class="eyes-shut" fill="none" stroke="#9C8E80" stroke-width="2.4" stroke-linecap="round">
+                <path d="M21 63 q4.5 3.5 9 0"/><path d="M40 62 q4.5 3.5 9 0"/>
+              </g>
+            </svg>
+          </span>
+          <span class="cat__z" aria-hidden="true"><span>z</span><span>z</span><span>Z</span></span>
+          <span class="cat__meow" aria-hidden="true">meow!</span>
+        </button>
+      </div>
+      <p class="fire-status" id="fire-status"></p>
+    </section>
+
+    <section class="each-day">
+      <h2>How each day works</h2>
+      <ol>
+        <li>The key to unlock a day's transmission goes up in <strong>#announcements</strong> on the NUCATS Discord, keep an eye out there!</li>
+        <li>Click that day's stocking and paste the key in to unlock the puzzle!</li>
+        <li>Read the transmission, try the puzzle, and ask for a hint or talk to others on the Discord if you need help!</li>
+      </ol>
+    </section>
+
+    <noscript><p class="panel">The stockings need JavaScript to open. Turn it on for this site and reload.</p></noscript>
+  </main>
+
+  <footer class="site-foot" id="site-foot"></footer>
+
+  <script src="assets/js/days.js?v=f4492dad1b"></script>
+  <script src="assets/js/site.js?v=c69ee08f5d"></script>
+</body>
+</html>

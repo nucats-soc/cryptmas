@@ -1,0 +1,6 @@
+# KRAMPUS-esque crawler policy, rules v1
+# If you're a person reading this: you're not a crawler, so the rule
+# below doesn't apply to you. As far as we know, at least...
+
+User-agent: *
+Disallow: /workshop/
