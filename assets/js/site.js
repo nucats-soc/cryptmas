@@ -36,6 +36,8 @@ function prettyDate(iso) {
 
 const TEST_DATE = "cryptmas.today";
 function testDate() {
+  const local = location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+  if (!local) return null;
   const override = new URLSearchParams(location.search).get("today");
   try {
     if (override === "") sessionStorage.removeItem(TEST_DATE);
